@@ -1,4 +1,4 @@
-# A warning, I may have overdone it with the comments and the details, sorry! ID: 2504977
+# A warning, I may have overdone it with the comments and the details, sorry!
 # -- Non-Challenge Part is on Github as well!
 # Important imports!
 # -- I-1. Regular Part's Imports:
@@ -470,4 +470,5 @@ def draw_circle(circle_center_point, starting_radius, circle_fill_colour, window
     return circle
     
 if (__name__ == "__main__"):
+
     main()
