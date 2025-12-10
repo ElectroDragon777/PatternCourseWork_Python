@@ -1,4 +1,4 @@
-# A warning, I may have overdone it with the comments and the details, sorry! ID: 2504977
+# A warning, I may have overdone it with the comments and the details, sorry!
 # Important imports!
 from graphix import *
 import math
@@ -169,4 +169,5 @@ def draw_circle(circle_center_point, starting_radius, circle_fill_colour, window
     circle.draw(window)
     
 if (__name__ == "__main__"):
+
     main()
